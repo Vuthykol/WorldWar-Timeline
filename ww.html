@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>World War — Interactive Timeline</title>
+  <link rel="stylesheet" href="ww.css">
+  <script src="ww.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>World War — Interactive Timeline</h1>
+        <p class="lead">Toggle between World War I and II. Click events to read details. Non-graphic, educational content.</p>
+      </div>
+      <div class="controls">
+        <button class="btn" id="ww1">World War I</button>
+        <button class="btn" id="ww2">World War II</button>
+        <button class="btn" id="reset">Reset</button>
+      </div>
+    </header>
+
+    <div class="main">
+      <section class="timeline" id="timeline" aria-live="polite">
+        <div class="centerline" id="events"></div>
+      </section>
+
+      <aside class="sidebar">
+        <div class="card">
+          <h4>Search events</h4>
+          <div class="search">
+            <input type="search" id="q" placeholder="type keyword, eg: armistice, d-day" />
+            <button class="btn" id="find">Find</button>
+          </div>
+        </div>
+
+        <div class="card" id="summary">
+          <h4>Summary</h4>
+          <p class="muted">Select an event to see details here.</p>
+        </div>
+
+        <div class="card">
+          <h4>About</h4>
+          <p class="muted" style="font-size:13px;margin:6px 0">This page is a simple interactive educational timeline. Dates and short descriptions are illustrative — consult history sources for deeper study.</p>
+        </div>
+      </aside>
+    </div>
+  </div>
+  </body>
+</html>
